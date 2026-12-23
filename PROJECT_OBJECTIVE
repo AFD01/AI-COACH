@@ -1,0 +1,115 @@
+# 🎯 IntervueAI – AI-Powered Real-Time Voice Interview Coach
+
+**Practice Smarter. Interview Better.**
+
+IntervueAI is an AI-powered interview preparation platform designed to simulate real-world interview experiences through natural voice-based conversations. It acts as an intelligent interviewer, allowing candidates to practice interviews, answer questions verbally, receive dynamic follow-up questions, and improve their interview performance through AI-driven feedback.
+
+## 🚀 Project Overview
+
+Traditional interview preparation platforms often rely on static questions and text-based interactions. IntervueAI aims to provide a more realistic and interactive experience through real-time voice communication and intelligent conversation.
+
+The system integrates Speech-to-Text (STT), Large Language Models (LLMs), and Text-to-Speech (TTS) technologies to create a conversational AI interviewer.
+
+## ✨ Key Features
+
+- **AI Voice Interview:** Natural voice-based interaction between candidates and an AI interviewer.
+- **Real-Time Speech Recognition:** Converts spoken responses into text.
+- **Intelligent Question Generation:** Generates interview questions based on the selected job role.
+- **Dynamic Follow-Up Questions:** Asks relevant follow-up questions based on previous answers.
+- **Multiple Interview Categories:** Supports Technical, HR, Behavioral, and Mixed interviews.
+- **Customizable Interview Settings:** Allows candidates to configure difficulty levels and interview duration.
+- **AI-Based Answer Evaluation:** Analyzes responses for relevance, clarity, structure, and quality.
+- **Performance Analysis:** Identifies strengths, weaknesses, and areas for improvement.
+- **Interview Reports:** Provides feedback to help candidates improve their interview skills.
+- **Candidate Management:** Stores candidate registration details and interview information.
+
+## 🛠️ Technology Stack
+
+| Component | Technology |
+|---|---|
+| Frontend | Python, Streamlit |
+| Backend | Python |
+| Voice Pipeline | Pipecat |
+| Speech-to-Text | Whisper.cpp |
+| Large Language Model | Ollama, Qwen 2.5 |
+| Text-to-Speech | Piper TTS |
+| Data Storage | CSV (initial implementation) |
+| Email Integration | Gmail SMTP |
+| Development Environment | Visual Studio Code |
+
+## 🧠 System Architecture
+
+The proposed voice interaction pipeline follows these stages:
+
+1. **Speech Input:** Captures the candidate's voice through a microphone.
+2. **Speech-to-Text:** Whisper converts spoken responses into text.
+3. **AI Processing:** Qwen processes the candidate's response and generates an appropriate interviewer response.
+4. **Text-to-Speech:** Piper converts the AI-generated response into speech.
+5. **Voice Interaction:** Pipecat coordinates the conversation pipeline to enable real-time interaction.
+6. **Performance Evaluation:** The system analyzes interview responses and generates feedback.
+
+## 📂 Project Structure
+
+```text
+IntervueAI/
+│
+├── AI_COACH/
+│   ├── app.py
+│   ├── candidates.csv
+│   └── .streamlit/
+│       └── secrets.toml
+│
+├── INTERVUEAI_VOICE/
+│   └── pipecat-quickstart/
+│       └── server/
+│           ├── bot.py
+│           ├── .env
+│           └── ...
+│
+├── README.md
+└── requirements.txt
+```
+
+*Project structure may evolve as frontend and voice backend integration progresses.*
+
+## ⚙️ Development Status
+
+IntervueAI is currently under development.
+
+- [x] Initial Streamlit frontend
+- [x] Candidate registration interface
+- [x] Candidate data storage using CSV
+- [x] Email confirmation functionality
+- [x] Basic text-based interview functionality
+- [x] Initial answer evaluation logic
+- [x] Local AI model setup
+- [x] Speech recognition and speech synthesis component setup
+- [ ] Complete Pipecat voice pipeline integration
+- [ ] Natural real-time AI interview conversation
+- [ ] Advanced AI-based interview evaluation
+- [ ] Interview history and report generation
+- [ ] Public cloud deployment
+
+## 🎯 Project Objectives
+
+- Make interview preparation more interactive and accessible.
+- Provide realistic interview simulations using AI voice technology.
+- Reduce interview anxiety through repeated practice.
+- Help candidates identify their strengths and weaknesses.
+- Improve communication and technical interview skills.
+
+## 🔮 Future Enhancements
+
+- Personalized AI interview experiences.
+- Support for multiple languages.
+- Advanced interview performance analytics.
+- Resume-based interview question generation.
+- Persistent database integration.
+- Public deployment with scalable AI inference.
+
+
+Annamalai University
+
+## 📌 Project Status
+
+Developed as an AI/ML project with a focus on real-time voice interaction, intelligent conversation, and automated interview evaluation.
